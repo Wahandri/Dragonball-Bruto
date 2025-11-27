@@ -1,0 +1,947 @@
+[
+  {
+    "id": "goku_base",
+    "nombre": "Goku",
+    "imag": "https://dragonball-api.com/characters/goku_normal.webp",
+    "ki": "60.000.000",
+    "rango": "A",
+    "raza": "Saiyan",
+    "genero": "Male",
+    "skills": [
+      "Kamehameha",
+      "Genkidama",
+      "Kaioken"
+    ],
+    "descripcion": "Saiyajin criado en la Tierra. En su estado base es un guerrero formidable capaz de multiplicar su poder con técnicas del Kaio del Norte."
+  },
+  {
+    "id": "goku_ssj",
+    "nombre": "Goku Super Saiyan",
+    "imag": "https://dragonball-api.com/transformations/goku_ssj.webp",
+    "ki": "3.000.000.000",
+    "rango": "S",
+    "raza": "Saiyan",
+    "genero": "Male",
+    "skills": [
+      "Kamehameha Furioso",
+      "Teletransportación",
+      "Rompedor de Límites"
+    ],
+    "descripcion": "La forma legendaria despertada por la ira contra Freezer. Su poder se multiplica por 50 y su corazón se llena de furia."
+  },
+  {
+    "id": "goku_ssj2",
+    "nombre": "Goku SSJ2",
+    "imag": "https://dragonball-api.com/transformations/goku_ssj2.webp",
+    "ki": "6.000.000.000",
+    "rango": "S",
+    "raza": "Saiyan",
+    "genero": "Male",
+    "skills": [
+      "Meteor Smash",
+      "Super Kamehameha",
+      "Ráfaga de Ki Instantánea"
+    ],
+    "descripcion": "Supera los límites del Super Saiyan. El aura se vuelve eléctrica y la velocidad aumenta drásticamente."
+  },
+  {
+    "id": "goku_ssj3",
+    "nombre": "Goku SSJ3",
+    "imag": "https://dragonball-api.com/transformations/goku_ssj3.webp",
+    "ki": "24.000.000.000",
+    "rango": "S+",
+    "raza": "Saiyan",
+    "genero": "Male",
+    "skills": [
+      "Puño del Dragón",
+      "Kamehameha Auténtico",
+      "Velocidad Luz"
+    ],
+    "descripcion": "Una transformación que consume mucha energía pero otorga un poder capaz de sacudir el Otro Mundo."
+  },
+  {
+    "id": "goku_god",
+    "nombre": "Goku Super Saiyan God",
+    "imag": "https://dragonball-api.com/transformations/goku_god.webp",
+    "ki": "100.000.000.000",
+    "rango": "S+",
+    "raza": "Saiyan-God",
+    "genero": "Male",
+    "skills": [
+      "God Kamehameha",
+      "Regeneración Divina",
+      "Aura de Dios"
+    ],
+    "descripcion": "El estado divino alcanzado mediante el ritual de los 5 Saiyajins. Posee Ki de los dioses."
+  },
+  {
+    "id": "goku_blue",
+    "nombre": "Goku SSJ Blue",
+    "imag": "https://dragonball-api.com/transformations/goku_blue.webp",
+    "ki": "1.000.000.000.000",
+    "rango": "Z",
+    "raza": "Saiyan-God",
+    "genero": "Male",
+    "skills": [
+      "Kaioken x20",
+      "Kamehameha Divino",
+      "Golpe de Dios"
+    ],
+    "descripcion": "La versión Super Saiyan del Dios Super Saiyan. Máximo control de Ki divino con una mente tranquila."
+  },
+  {
+    "id": "goku_ui",
+    "nombre": "Goku Ultra Instinto",
+    "imag": "https://dragonball-api.com/transformations/goku_ui.webp",
+    "ki": "50.000.000.000.000",
+    "rango": "Z",
+    "raza": "Saiyan-God",
+    "genero": "Male",
+    "skills": [
+      "Evasión Perfecta",
+      "Kamehameha Deslizante",
+      "Danza de Plata"
+    ],
+    "descripcion": "El estado de los Ángeles. El cuerpo se mueve sin pensar, alcanzando la reacción perfecta en combate."
+  },
+  {
+    "id": "vegeta_base",
+    "nombre": "Vegeta",
+    "imag": "https://dragonball-api.com/characters/vegeta_normal.webp",
+    "ki": "54.000.000",
+    "rango": "A",
+    "raza": "Saiyan",
+    "genero": "Male",
+    "skills": [
+      "Galick Gun",
+      "Big Bang Attack",
+      "Cañón Espiritual"
+    ],
+    "descripcion": "El Príncipe de los Saiyajin. Un genio del combate táctico y despiadado que siempre busca superar a Goku."
+  },
+  {
+    "id": "vegeta_ssj",
+    "nombre": "Vegeta Super Saiyan",
+    "imag": "https://dragonball-api.com/transformations/vegeta_ssj.webp",
+    "ki": "2.700.000.000",
+    "rango": "S",
+    "raza": "Saiyan",
+    "genero": "Male",
+    "skills": [
+      "Super Big Bang",
+      "Ataque de Brillo Final",
+      "Lluvia de Energía"
+    ],
+    "descripcion": "Despertó este poder por pura frustración al no poder superar a Goku. Su orgullo es su mayor arma."
+  },
+  {
+    "id": "vegeta_majin",
+    "nombre": "Majin Vegeta",
+    "imag": "https://dragonball-api.com/transformations/majin_vegeta.webp",
+    "ki": "6.000.000.000",
+    "rango": "S+",
+    "raza": "Saiyan",
+    "genero": "Male",
+    "skills": [
+      "Explosión Final",
+      "Anillos de Poder",
+      "Impacto Oscuro"
+    ],
+    "descripcion": "Vegeta poseído por Babidi. Recuperó su maldad original para poder luchar contra Goku al máximo de SSJ2."
+  },
+  {
+    "id": "vegeta_god",
+    "nombre": "Vegeta Super Saiyan God",
+    "imag": "https://dragonball-api.com/transformations/vegeta_god.webp",
+    "ki": "95.000.000.000",
+    "rango": "S+",
+    "raza": "Saiyan-God",
+    "genero": "Male",
+    "skills": [
+      "God Galick Gun",
+      "Prominencia Flash",
+      "Velocidad Divina"
+    ],
+    "descripcion": "Alcanzó el estado Dios por entrenamiento puro con Whis, sin necesidad del ritual."
+  },
+  {
+    "id": "vegeta_blue",
+    "nombre": "Vegeta SSJ Blue",
+    "imag": "https://dragonball-api.com/transformations/vegeta_blue.webp",
+    "ki": "1.000.000.000.000",
+    "rango": "Z",
+    "raza": "Saiyan-God",
+    "genero": "Male",
+    "skills": [
+      "Resplandor Final Divino",
+      "Golpe Salvaje",
+      "Puño de Dios"
+    ],
+    "descripcion": "Superó los límites de los dioses por su propia cuenta. Su aura es más agresiva que la de Goku."
+  },
+  {
+    "id": "vegeta_ego",
+    "nombre": "Vegeta Ultra Ego",
+    "imag": "https://dragonball-api.com/transformations/vegeta_ego.webp",
+    "ki": "50.000.000.000.000",
+    "rango": "Z",
+    "raza": "Saiyan-God",
+    "genero": "Male",
+    "skills": [
+      "Hakai",
+      "Poder de la Destrucción",
+      "Sudoquismo de Batalla"
+    ],
+    "descripcion": "El poder de un Dios de la Destrucción. Se vuelve más fuerte cuanto más daño recibe."
+  },
+  {
+    "id": "gohan_teen",
+    "nombre": "Gohan (Joven)",
+    "imag": "https://dragonball-api.com/characters/gohan_ssj2.webp",
+    "ki": "70.000.000",
+    "rango": "S",
+    "raza": "Saiyan-Human",
+    "genero": "Male",
+    "skills": [
+      "Masenko",
+      "Kamehameha Padre-Hijo",
+      "Ira Oculta"
+    ],
+    "descripcion": "El hijo de Goku durante los juegos de Cell. Un niño amable con un poder demoníaco dormido."
+  },
+  {
+    "id": "gohan_ssj2",
+    "nombre": "Gohan SSJ2 (Joven)",
+    "imag": "https://dragonball-api.com/transformations/gohan_ssj2.webp",
+    "ki": "4.000.000.000",
+    "rango": "S",
+    "raza": "Saiyan-Human",
+    "genero": "Male",
+    "skills": [
+      "Kamehameha de Una Mano",
+      "Golpe de Furia",
+      "Explosión Emocional"
+    ],
+    "descripcion": "La primera vez que un Saiyajin alcanzó el nivel 2. Humilló a Cell Perfecto con facilidad."
+  },
+  {
+    "id": "gohan_ultimate",
+    "nombre": "Gohan Definitivo",
+    "imag": "https://dragonball-api.com/transformations/gohan_ultimate.webp",
+    "ki": "50.000.000.000",
+    "rango": "S+",
+    "raza": "Saiyan-Human",
+    "genero": "Male",
+    "skills": [
+      "Burst Rush",
+      "Masenko Definitivo",
+      "Potencial Desatado"
+    ],
+    "descripcion": "Todo su potencial desbloqueado por el Anciano Kaioshin. No necesita transformarse en SSJ."
+  },
+  {
+    "id": "gohan_beast",
+    "nombre": "Gohan Bestia",
+    "imag": "https://dragonball-api.com/transformations/gohan_beast.webp",
+    "ki": "1.200.000.000.000",
+    "rango": "Z",
+    "raza": "Saiyan-Human",
+    "genero": "Male",
+    "skills": [
+      "Makankosappo Especial",
+      "Ira Desatada",
+      "Rompedor Celestial"
+    ],
+    "descripcion": "La evolución final de Gohan, despertando un poder que rivaliza con el Instinto de Goku y el Ego de Vegeta."
+  },
+  {
+    "id": "trunks_future",
+    "nombre": "Trunks del Futuro",
+    "imag": "https://dragonball-api.com/characters/future_trunks.webp",
+    "ki": "35.000.000",
+    "rango": "A",
+    "raza": "Saiyan-Human",
+    "genero": "Male",
+    "skills": [
+      "Burning Attack",
+      "Corte de Espada",
+      "Masenko"
+    ],
+    "descripcion": "El único superviviente de los guerreros Z en su línea temporal. No duda en eliminar a sus enemigos."
+  },
+  {
+    "id": "trunks_rage",
+    "nombre": "Trunks Super Saiyan Rage",
+    "imag": "https://dragonball-api.com/transformations/trunks_rage.webp",
+    "ki": "850.000.000.000",
+    "rango": "S+",
+    "raza": "Saiyan-Human",
+    "genero": "Male",
+    "skills": [
+      "Espada de Esperanza",
+      "Galick Gun Final",
+      "Aura de Ira"
+    ],
+    "descripcion": "Una transformación única nacida de la pura desesperación contra Zamasu. Rivaliza con el SSJ Blue."
+  },
+  {
+    "id": "piccolo",
+    "nombre": "Piccolo",
+    "imag": "https://dragonball-api.com/characters/picolo_normal.webp",
+    "ki": "2.000.000",
+    "rango": "B",
+    "raza": "Namekian",
+    "genero": "Male",
+    "skills": [
+      "Makankosappo",
+      "Regeneración",
+      "Granada Infernal"
+    ],
+    "descripcion": "Super Namekiano estratega. Fusionado con Nail y Kami-sama, posee sabiduría y fuerza."
+  },
+  {
+    "id": "piccolo_orange",
+    "nombre": "Orange Piccolo",
+    "imag": "https://dragonball-api.com/transformations/piccolo_orange.webp",
+    "ki": "900.000.000.000",
+    "rango": "Z",
+    "raza": "Namekian",
+    "genero": "Male",
+    "skills": [
+      "Cañón Demoníaco Apocalíptico",
+      "Gigantificación",
+      "Golpe Namekiano"
+    ],
+    "descripcion": "El potencial desbloqueado de Piccolo más un 'extra' concedido por Shenron. Le da una musculatura y poder colosales."
+  },
+  {
+    "id": "frieza_1",
+    "nombre": "Freezer (1ª Forma)",
+    "imag": "https://dragonball-api.com/characters/frieza.webp",
+    "ki": "530.000",
+    "rango": "B",
+    "raza": "Frieza Race",
+    "genero": "Male",
+    "skills": [
+      "Rayo Mortal",
+      "Telequinesis",
+      "Supernova Pequeña"
+    ],
+    "descripcion": "La forma base del emperador. Incluso en esta forma destruyó el Planeta Vegeta."
+  },
+  {
+    "id": "frieza_final",
+    "nombre": "Freezer (Forma Final)",
+    "imag": "https://dragonball-api.com/transformations/frieza_final.webp",
+    "ki": "120.000.000",
+    "rango": "A",
+    "raza": "Frieza Race",
+    "genero": "Male",
+    "skills": [
+      "Rayo Mortal",
+      "Bola Mortal 100%",
+      "Disco Destructor"
+    ],
+    "descripcion": "Su forma original y más aerodinámica. Fue la pesadilla de Goku en Namek."
+  },
+  {
+    "id": "frieza_golden",
+    "nombre": "Golden Freezer",
+    "imag": "https://dragonball-api.com/transformations/frieza_golden.webp",
+    "ki": "1.000.000.000.000",
+    "rango": "Z",
+    "raza": "Frieza Race",
+    "genero": "Male",
+    "skills": [
+      "Rayo Mortal Emperador",
+      "Rompedor de Tierra",
+      "Jaula de Energía"
+    ],
+    "descripcion": "Evolución alcanzada tras entrenar por primera vez en su vida. Rivaliza con el SSJ Blue."
+  },
+  {
+    "id": "frieza_black",
+    "nombre": "Black Freezer",
+    "imag": "https://dragonball-api.com/transformations/black_frieza.webp",
+    "ki": "5.000.000.000.000",
+    "rango": "Z",
+    "raza": "Frieza Race",
+    "genero": "Male",
+    "skills": [
+      "Rayo Mortal Instantáneo",
+      "Supernova Oscura",
+      "Golpe de un Solo Toque"
+    ],
+    "descripcion": "Tras entrenar 10 años en una habitación del tiempo, superó a los Saiyajins y a los Dioses de un golpe."
+  },
+  {
+    "id": "cell_1",
+    "nombre": "Cell (Imperfecto)",
+    "imag": "https://dragonball-api.com/characters/cell.webp",
+    "ki": "300.000.000",
+    "rango": "A",
+    "raza": "Android",
+    "genero": "Male",
+    "skills": [
+      "Absorción",
+      "Kamehameha",
+      "Cola Aguijón"
+    ],
+    "descripcion": "Bio-androide que necesita absorber a los androides 17 y 18 para ser completo."
+  },
+  {
+    "id": "cell_perfect",
+    "nombre": "Cell Perfecto",
+    "imag": "https://dragonball-api.com/transformations/cell_perfect.webp",
+    "ki": "900.000.000",
+    "rango": "S",
+    "raza": "Android",
+    "genero": "Male",
+    "skills": [
+      "Kamehameha Solar",
+      "Barrera Perfecta",
+      "Transmisión Instantánea"
+    ],
+    "descripcion": "La forma perfecta tras absorber a 17 y 18. Posee las células de todos los guerreros Z."
+  },
+  {
+    "id": "buu_fat",
+    "nombre": "Majin Buu",
+    "imag": "https://dragonball-api.com/characters/majin_buu.webp",
+    "ki": "1.000.000.000",
+    "rango": "S+",
+    "raza": "Majin",
+    "genero": "Male",
+    "skills": [
+      "Rayo de Chocolate",
+      "Vaporizar",
+      "Curación"
+    ],
+    "descripcion": "Entidad mágica destructora con mente infantil pero poder catastrófico."
+  },
+  {
+    "id": "buu_super",
+    "nombre": "Super Buu",
+    "imag": "https://dragonball-api.com/transformations/buu_super.webp",
+    "ki": "2.000.000.000",
+    "rango": "S+",
+    "raza": "Majin",
+    "genero": "Male",
+    "skills": [
+      "Grito Dimensional",
+      "Ataque Exterminio Humano",
+      "Absorción"
+    ],
+    "descripcion": "La manifestación de la maldad pura de Buu. Es inteligente y absorbe a guerreros para hacerse más fuerte."
+  },
+  {
+    "id": "buu_kid",
+    "nombre": "Kid Buu",
+    "imag": "https://dragonball-api.com/characters/kid_buu.webp",
+    "ki": "1.150.000.000",
+    "rango": "S+",
+    "raza": "Majin",
+    "genero": "Male",
+    "skills": [
+      "Bola Vanishing",
+      "Destrucción Planetaria",
+      "Regeneración Infinita"
+    ],
+    "descripcion": "La forma original de Buu, pura maldad y destrucción sin conciencia ni freno."
+  },
+  {
+    "id": "broly_base",
+    "nombre": "Broly (DBS)",
+    "imag": "https://dragonball-api.com/characters/broly.webp",
+    "ki": "100.000.000",
+    "rango": "S",
+    "raza": "Saiyan",
+    "genero": "Male",
+    "skills": [
+      "Furia Creciente",
+      "Cañón Borrador",
+      "Adaptación"
+    ],
+    "descripcion": "Un Saiyajin exiliado con un potencial de crecimiento ilimitado durante el combate."
+  },
+  {
+    "id": "broly_lssj",
+    "nombre": "Broly Full Power",
+    "imag": "https://dragonball-api.com/transformations/broly_lssj.webp",
+    "ki": "1.400.000.000.000",
+    "rango": "Z",
+    "raza": "Saiyan",
+    "genero": "Male",
+    "skills": [
+      "Cañón Borrador Gigante",
+      "Meteoro Omega",
+      "Barrera Irrompible"
+    ],
+    "descripcion": "El Super Saiyajin Legendario. Una fuerza de la naturaleza imparable que pierde la razón."
+  },
+  {
+    "id": "jiren",
+    "nombre": "Jiren",
+    "imag": "https://dragonball-api.com/characters/jiren.webp",
+    "ki": "900.000.000.000",
+    "rango": "S+",
+    "raza": "Unknown",
+    "genero": "Male",
+    "skills": [
+      "Impacto de Poder",
+      "Mirada de Ki",
+      "Muro de Energía"
+    ],
+    "descripcion": "El mortal más fuerte del Universo 11. Su poder supera al de un Dios de la Destrucción."
+  },
+  {
+    "id": "jiren_full",
+    "nombre": "Jiren Full Power",
+    "imag": "https://dragonball-api.com/transformations/jiren_full.webp",
+    "ki": "1.500.000.000.000",
+    "rango": "Z",
+    "raza": "Unknown",
+    "genero": "Male",
+    "skills": [
+      "Tormenta Omega",
+      "Impacto Colosal",
+      "Aura de Fuego"
+    ],
+    "descripcion": "Jiren rompiendo sus límites emocionales y físicos. Su aura quema como el fuego."
+  },
+  {
+    "id": "goku_black",
+    "nombre": "Goku Black",
+    "imag": "https://dragonball-api.com/characters/goku_black.webp",
+    "ki": "800.000.000.000",
+    "rango": "S+",
+    "raza": "Saiyan-God",
+    "genero": "Male",
+    "skills": [
+      "Kamehameha Oscuro",
+      "Espada de Ki",
+      "Viaje en el Tiempo"
+    ],
+    "descripcion": "Zamasu en el cuerpo de Goku. Busca la erradicación de los mortales por 'justicia'."
+  },
+  {
+    "id": "black_rose",
+    "nombre": "Goku Black Rosé",
+    "imag": "https://dragonball-api.com/transformations/black_rose.webp",
+    "ki": "1.100.000.000.000",
+    "rango": "Z",
+    "raza": "Saiyan-God",
+    "genero": "Male",
+    "skills": [
+      "Guadaña del Dolor",
+      "Lazo Divino",
+      "Kamehameha Rosé"
+    ],
+    "descripcion": "La versión Super Saiyan de un Dios en el cuerpo de un Saiyajin. Poder y elegancia letal."
+  },
+  {
+    "id": "zamasu",
+    "nombre": "Zamasu",
+    "imag": "https://dragonball-api.com/characters/zamasu.webp",
+    "ki": "500.000.000",
+    "rango": "S",
+    "raza": "Kai",
+    "genero": "Male",
+    "skills": [
+      "Inmortalidad",
+      "Espada de Ki",
+      "Justicia Divina"
+    ],
+    "descripcion": "Aprendiz de Kaioshin inmortal. Su cuerpo no puede ser destruido, solo sellado."
+  },
+  {
+    "id": "zamasu_fused",
+    "nombre": "Zamasu Fusión",
+    "imag": "https://dragonball-api.com/transformations/zamasu_fused.webp",
+    "ki": "2.000.000.000.000",
+    "rango": "Z",
+    "raza": "Kai-God",
+    "genero": "Male",
+    "skills": [
+      "Hojas del Juicio",
+      "Luz de la Absolución",
+      "Ira Sagrada"
+    ],
+    "descripcion": "La fusión de Black y Zamasu. Un dios inmortal con poder infinito, pero inestable."
+  },
+  {
+    "id": "hit",
+    "nombre": "Hit",
+    "imag": "https://dragonball-api.com/characters/hit.webp",
+    "ki": "10.000.000.000",
+    "rango": "S+",
+    "raza": "Unknown",
+    "genero": "Male",
+    "skills": [
+      "Salto Temporal",
+      "Golpe Invisible",
+      "Técnica de Asesinato"
+    ],
+    "descripcion": "El asesino legendario del Universo 6. Puede detener el tiempo y mejorar en medio del combate."
+  },
+  {
+    "id": "kefla",
+    "nombre": "Kefla",
+    "imag": "https://dragonball-api.com/characters/kefla.webp",
+    "ki": "700.000.000.000",
+    "rango": "S+",
+    "raza": "Saiyan",
+    "genero": "Female",
+    "skills": [
+      "Rayo Gigantesco",
+      "Cañón de Estallido",
+      "Láseres de Ki"
+    ],
+    "descripcion": "La fusión Pothala de Caulifla y Kale. Tiene un potencial ilimitado y una confianza desbordante."
+  },
+  {
+    "id": "beerus",
+    "nombre": "Bills (Beerus)",
+    "imag": "https://dragonball-api.com/characters/beerus.webp",
+    "ki": "50.000.000.000",
+    "rango": "Z",
+    "raza": "God",
+    "genero": "Male",
+    "skills": [
+      "Hakai",
+      "Esfera de la Destrucción",
+      "Instinto (Básico)"
+    ],
+    "descripcion": "El Dios de la Destrucción del Universo 7. Su trabajo es mantener el equilibrio destruyendo planetas."
+  },
+  {
+    "id": "whis",
+    "nombre": "Whis",
+    "imag": "https://dragonball-api.com/characters/whis.webp",
+    "ki": "100.000.000.000",
+    "rango": "Z",
+    "raza": "Angel",
+    "genero": "Male",
+    "skills": [
+      "Doctrina Egoísta",
+      "Retroceso Temporal",
+      "Materialización"
+    ],
+    "descripcion": "El Ángel encargado de asistir y entrenar a Bills. Es el ser más rápido y poderoso del Universo 7."
+  },
+  {
+    "id": "bardock",
+    "nombre": "Bardock",
+    "imag": "https://dragonball-api.com/characters/bardock.webp",
+    "ki": "10.000",
+    "rango": "C",
+    "raza": "Saiyan",
+    "genero": "Male",
+    "skills": [
+      "Cañón Espiritual Final",
+      "Javalin Disparador",
+      "Premonición"
+    ],
+    "descripcion": "Padre de Goku. Un guerrero de clase baja que se rebeló contra Freezer hasta el final."
+  },
+  {
+    "id": "bardock_ssj",
+    "nombre": "Bardock Super Saiyan",
+    "imag": "https://dragonball-api.com/transformations/bardock_ssj.webp",
+    "ki": "500.000",
+    "rango": "A",
+    "raza": "Saiyan",
+    "genero": "Male",
+    "skills": [
+      "Cañón Espiritual",
+      "Golpe de Venganza",
+      "Furia Saiyan"
+    ],
+    "descripcion": "En una línea temporal alternativa, Bardock viaja al pasado y se transforma en el Super Saiyan de la leyenda."
+  },
+  {
+    "id": "krillin",
+    "nombre": "Krillin",
+    "imag": "https://dragonball-api.com/characters/krillin.webp",
+    "ki": "75.000",
+    "rango": "C",
+    "raza": "Human",
+    "genero": "Male",
+    "skills": [
+      "Kienzan",
+      "Taiyoken",
+      "Kamehameha Disperso"
+    ],
+    "descripcion": "El humano más fuerte de la Tierra. Mejor amigo de Goku y ex-monje shaolin."
+  },
+  {
+    "id": "tenshinhan",
+    "nombre": "Ten Shin Han",
+    "imag": "https://dragonball-api.com/characters/tenshinhan.webp",
+    "ki": "80.000",
+    "rango": "C",
+    "raza": "Human",
+    "genero": "Male",
+    "skills": [
+      "Kikoho",
+      "Dodompa",
+      "Golpe Voleibol"
+    ],
+    "descripcion": "Guerrero de tres ojos. Su técnica Kikoho puede detener incluso a Cell Perfecto."
+  },
+  {
+    "id": "yamcha",
+    "nombre": "Yamcha",
+    "imag": "https://dragonball-api.com/characters/yamcha.webp",
+    "ki": "15.000",
+    "rango": "D",
+    "raza": "Human",
+    "genero": "Male",
+    "skills": [
+      "Rogafufuken",
+      "Sokidan",
+      "Kamehameha"
+    ],
+    "descripcion": "Ex-bandido del desierto. Famoso por su técnica del Lobo y por morir contra los Saibaman."
+  },
+  {
+    "id": "roshi",
+    "nombre": "Maestro Roshi",
+    "imag": "https://dragonball-api.com/characters/roshi.webp",
+    "ki": "10.000",
+    "rango": "D",
+    "raza": "Human",
+    "genero": "Male",
+    "skills": [
+      "Kamehameha Original",
+      "Mafuba",
+      "Estado Max Power"
+    ],
+    "descripcion": "El legendario Dios de las Artes Marciales. Posee una experiencia de combate inigualable."
+  },
+  {
+    "id": "android_18",
+    "nombre": "Androide 18",
+    "imag": "https://dragonball-api.com/characters/android_18.webp",
+    "ki": "280.000.000",
+    "rango": "A",
+    "raza": "Android",
+    "genero": "Female",
+    "skills": [
+      "Disco Destructor",
+      "Energía Ilimitada",
+      "Rayo de Dedo"
+    ],
+    "descripcion": "Hermana de 17 y esposa de Krillin. Fuerte, fría pero leal a su familia."
+  },
+  {
+    "id": "android_17",
+    "nombre": "Androide 17",
+    "imag": "https://dragonball-api.com/characters/android_17.webp",
+    "ki": "300.000.000",
+    "rango": "S",
+    "raza": "Android",
+    "genero": "Male",
+    "skills": [
+      "Barrera Androide",
+      "Energía Ilimitada",
+      "Rayo Eléctrico"
+    ],
+    "descripcion": "Ganador del Torneo del Poder. Su energía ilimitada y barreras lo hacen un aliado vital."
+  },
+  {
+    "id": "android_16",
+    "nombre": "Androide 16",
+    "imag": "https://dragonball-api.com/characters/android_16.webp",
+    "ki": "320.000.000",
+    "rango": "A",
+    "raza": "Android",
+    "genero": "Male",
+    "skills": [
+      "Hell Flash",
+      "Puño Cohete",
+      "Abrazo Mortal"
+    ],
+    "descripcion": "Un androide totalmente mecánico y pacífico amante de la naturaleza."
+  },
+  {
+    "id": "cooler",
+    "nombre": "Cooler",
+    "imag": "https://dragonball-api.com/characters/cooler.webp",
+    "ki": "470.000.000",
+    "rango": "A",
+    "raza": "Frieza Race",
+    "genero": "Male",
+    "skills": [
+      "Supernova",
+      "Rayo Ocular",
+      "Golpe de Honor"
+    ],
+    "descripcion": "Hermano mayor de Freezer. A diferencia de él, Cooler siempre se asegura de rematar a sus enemigos."
+  },
+  {
+    "id": "cooler_final",
+    "nombre": "Cooler Forma Final",
+    "imag": "https://dragonball-api.com/transformations/cooler_final.webp",
+    "ki": "600.000.000",
+    "rango": "S",
+    "raza": "Frieza Race",
+    "genero": "Male",
+    "skills": [
+      "Supernova de la Venganza",
+      "Máscara de Combate",
+      "Carga Blindada"
+    ],
+    "descripcion": "Una transformación más allá de la de Freezer. Su armadura biológica es casi impenetrable."
+  },
+  {
+    "id": "janemba",
+    "nombre": "Janemba",
+    "imag": "https://dragonball-api.com/characters/janemba.webp",
+    "ki": "2.500.000.000",
+    "rango": "S+",
+    "raza": "Demon",
+    "genero": "Male",
+    "skills": [
+      "Espada Dimensional",
+      "Teletransportación de Cubos",
+      "Manipulación de Realidad"
+    ],
+    "descripcion": "La encarnación de toda la maldad de las almas del infierno. Solo la fusión de Gogeta pudo detenerlo."
+  },
+  {
+    "id": "ginyu",
+    "nombre": "Capitán Ginyu",
+    "imag": "https://dragonball-api.com/characters/ginyu.webp",
+    "ki": "120.000",
+    "rango": "B",
+    "raza": "Unknown",
+    "genero": "Male",
+    "skills": [
+      "Cambio de Cuerpo",
+      "Pose de Pelea",
+      "Rayo Lechoso"
+    ],
+    "descripcion": "Líder de las Fuerzas Especiales. Leal a Freezer y famoso por robar cuerpos más fuertes."
+  },
+  {
+    "id": "nappa",
+    "nombre": "Nappa",
+    "imag": "https://dragonball-api.com/characters/nappa.webp",
+    "ki": "4.000",
+    "rango": "C",
+    "raza": "Saiyan",
+    "genero": "Male",
+    "skills": [
+      "Rompedor de Volcanes",
+      "Bomber DX",
+      "Saludo Nappa"
+    ],
+    "descripcion": "General Saiyajin de élite. Disfruta destruyendo ciudades con dos dedos."
+  },
+  {
+    "id": "raditz",
+    "nombre": "Raditz",
+    "imag": "https://dragonball-api.com/characters/raditz.webp",
+    "ki": "1.500",
+    "rango": "D",
+    "raza": "Saiyan",
+    "genero": "Male",
+    "skills": [
+      "Doble Domingo",
+      "Fin de Semana",
+      "Sábado Crush"
+    ],
+    "descripcion": "Hermano mayor de Goku. Su llegada marcó el inicio de Dragon Ball Z."
+  },
+  {
+    "id": "saibaman",
+    "nombre": "Saibaman",
+    "imag": "https://dragonball-api.com/characters/saibaman.webp",
+    "ki": "1.200",
+    "rango": "D",
+    "raza": "Unknown",
+    "genero": "Unknown",
+    "skills": [
+      "Ácido",
+      "Autodestrucción",
+      "Golpe Salvaje"
+    ],
+    "descripcion": "Armas biológicas cultivables usadas por los Saiyajin. Desechables pero peligrosos."
+  },
+  {
+    "id": "mr_satan",
+    "nombre": "Mr. Satan",
+    "imag": "https://dragonball-api.com/characters/mr_satan.webp",
+    "ki": "10",
+    "rango": "D",
+    "raza": "Human",
+    "genero": "Male",
+    "skills": [
+      "Puño Dinamita",
+      "Regalo Bomba",
+      "Dolor de Estómago Fingido"
+    ],
+    "descripcion": "El campeón mundial de artes marciales. Salvó al universo pidiendo a la gente que levantara las manos."
+  },
+  {
+    "id": "dabra",
+    "nombre": "Dabra",
+    "imag": "https://dragonball-api.com/characters/dabra.webp",
+    "ki": "800.000.000",
+    "rango": "S",
+    "raza": "Demon",
+    "genero": "Male",
+    "skills": [
+      "Escupitajo de Piedra",
+      "Espada de Oscuridad",
+      "Aliento de Fuego"
+    ],
+    "descripcion": "El Rey del Reino de los Demonios controlado por Babidi. Su poder rivaliza con el de Cell Perfecto."
+  },
+  {
+    "id": "gotenks_ssj3",
+    "nombre": "Gotenks SSJ3",
+    "imag": "https://dragonball-api.com/transformations/gotenks_ssj3.webp",
+    "ki": "20.000.000.000",
+    "rango": "S+",
+    "raza": "Saiyan-Human",
+    "genero": "Male",
+    "skills": [
+      "Fantasmas Kamikaze",
+      "Donuts Galácticos",
+      "Voleibol Buu"
+    ],
+    "descripcion": "La fusión de niños alcanzó el nivel 3. Poder inmenso pero dura solo 5 minutos."
+  },
+  {
+    "id": "vegito_blue",
+    "nombre": "Vegito Blue",
+    "imag": "https://dragonball-api.com/transformations/vegito_blue.webp",
+    "ki": "9.000.000.000.000",
+    "rango": "Z",
+    "raza": "Saiyan",
+    "genero": "Male",
+    "skills": [
+      "Espada de Espíritu Final",
+      "Big Bang Kamehameha",
+      "Kamehameha Final"
+    ],
+    "descripcion": "La fusión Pothala definitiva contra Zamasu. Su poder era tal que la fusión se deshizo antes de tiempo."
+  },
+  {
+    "id": "gogeta_blue",
+    "nombre": "Gogeta Blue",
+    "imag": "https://dragonball-api.com/transformations/gogeta_blue.webp",
+    "ki": "9.000.000.000.000",
+    "rango": "Z",
+    "raza": "Saiyan",
+    "genero": "Male",
+    "skills": [
+      "Rompedor de Polvo Estelar",
+      "Big Bang Kamehameha",
+      "Lluvia de Meteoros"
+    ],
+    "descripcion": "La fusión Metamoru definitiva contra Broly. Tan fuerte que rompió la dimensión de la realidad."
+  }
+]
